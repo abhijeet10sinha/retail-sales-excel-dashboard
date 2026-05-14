@@ -1,0 +1,15 @@
+Retail Sales Performance Dashboard - Business Insights
+
+1. Technology generated the highest sales among all product categories, followed by Furniture and Office Supplies.
+
+2. The West region delivered the highest profit, making it the strongest regional contributor.
+
+3. Consumer segment contributed the highest sales compared to Corporate and Home Office segments.
+
+4. Sales showed strong growth in the later months of the year, especially around November and December.
+
+5. Tables and Bookcases showed negative profit, indicating loss-making sub-categories that require pricing or discount review.
+
+6. Top-selling products were mainly high-value technology and office equipment items, showing strong revenue contribution from premium products.
+
+7. The dashboard allows users to filter performance by Region, Category, Segment, and Order Year for interactive business analysis.
